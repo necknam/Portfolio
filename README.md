@@ -1,11 +1,11 @@
 # 오호민 | AI 연구·개발 포트폴리오
 
-단국대학교에서 수학을 전공하고 아주대학교 인공지능학과에서 석사 학위를 받았습니다. 석사 과정에서는 강화학습으로 무선 센서의 전송 정책을 연구했습니다. 팀 프로젝트 GrowPath에서는 LLM이 만든 학습 계획을 검증하는 백엔드 기능을 구현했습니다.
+단국대학교에서 수학을 전공하고 아주대학교 인공지능학과에서 석사 학위를 받았습니다. 석사 과정에서는 강화학습으로 무선 센서의 전송 정책을 연구했습니다. 팀 프로젝트 GrowPath에서는 역량 진단과 로드맵 에이전트를 개발하고, 모델 생성 작업을 사용자 화면과 연결했습니다.
 
 | 주요 작업 | 직접 맡은 일 | 확인할 자료 |
 | --- | --- | --- |
 | **무선 센서 네트워크 연구** | Decision Transformer로 전송을 맡을 노드를 고르고, MATLAB에서 DQN·LEACH-RLC와 비교했습니다. | [연구 기록](docs/wsn-research.md) · [결과 CSV와 차트](https://github.com/necknam/wsn-rl-benchmark) |
-| **GrowPath** | FastAPI에서 모델이 반환한 자료 ID를 검증하고, 빠진 과제만 다시 요청하도록 구현했습니다. | [프로젝트 기여 기록](docs/growpath.md) · [구현 PR #265](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/265) |
+| **GrowPath** | 진단 문항 사전 생성, LangGraph 기반 진단·로드맵 에이전트 개발, PostgreSQL 작업 상태 관리와 Qwen LoRA 학습·평가에 참여했습니다. | [프로젝트 기여 기록](docs/growpath.md) · [학습 흐름 PR #61](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/61) |
 
 ## 석사 연구 · 무선 센서의 전송 부담 분산
 
@@ -15,17 +15,20 @@
 
 ## GrowPath · 사내 역량 진단과 학습 로드맵
 
-SK네트웍스 Family AI 캠프에서 진행한 팀 프로젝트입니다. 직원이 고른 자료를 바탕으로 학습 과제를 제안합니다. Ollama가 반환한 JSON에 사용자가 고르지 않은 자료가 들어가거나 과제가 빠지는 경우가 있어, 자료 참조를 검사하고 누락된 스킬의 과제를 다시 요청하는 흐름을 구현했습니다.
+SK네트웍스 Family AI 캠프에서 직원의 목표와 스킬을 바탕으로 학습 계획을 만드는 서비스를 개발했습니다.
 
-부서장 피드백을 반영하는 단계에서는 React 화면에서 기존 수정안과 생성 중인 작업을 이어서 열도록 했습니다. 서버에서는 PostgreSQL 트랜잭션 안에서 진행 중인 작업 확인과 새 작업 등록을 처리했습니다. Qwen LoRA 학습과 출력 비교에도 팀원들과 참여했습니다. [팀 저장소](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team) · [Qwen 실험 저장소](https://github.com/necknam/growpath-qwen-workbench)
+- **화면에서 기다리는 구간 줄이기** — 직원이 입력을 검토하는 사이 FastAPI가 선택된 스킬의 진단 문항을 생성하도록 연결했습니다. 진단 뒤에는 로드맵과 자료도 백그라운드에서 준비했습니다. [학습 흐름 PR #61](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/61)
+- **에이전트 개발** — LangGraph 기반 진단·로드맵 에이전트에서 확정된 스킬과 진단 결과를 다음 단계에 넘기는 입력 구조를 다듬고, Ollama 출력의 자료 참조와 과제를 검증했습니다. [에이전트 변경 PR #70](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/70)
+- **PostgreSQL** — 팀의 DB·벡터 검색 초기 설계에 참여했습니다. 수정안 생성에서는 프로젝트 행 잠금으로 진행 작업 조회와 새 작업 등록을 한 트랜잭션에 묶었습니다. [수정안 PR #284](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/284)
+- **Qwen LoRA 파인튜닝** — 팀원들과 Qwen 27B를 학습하고, 평가 입력별로 요청한 변경과 기존 항목의 보존 여부를 살폈습니다. [Qwen 실험 저장소](https://github.com/necknam/growpath-qwen-workbench)
 
 ## 사용한 기술
 
 | 영역 | 기술과 활용 |
 | --- | --- |
 | 강화학습·시퀀스 모델링 | MATLAB, Decision Transformer, DQN으로 정책 구현과 실험 비교 |
-| LLM | Ollama 응답 검증, Qwen LoRA 학습과 출력 평가, LangGraph 기반 팀 워크플로 점검 |
-| 서비스 개발 | Python·FastAPI로 생성 요청과 응답 처리, PostgreSQL·SQL로 생성 작업 상태 관리, React·TypeScript로 진행 상태 표시 |
+| LLM·에이전트 | LangGraph로 진단과 로드맵 생성, Ollama로 모델 호출, Qwen LoRA 학습과 출력 평가 |
+| 서비스 개발 | Python·FastAPI로 백그라운드 생성, React·TypeScript로 화면 상태 관리, PostgreSQL·pgvector로 작업 관리와 자료 검색 |
 
 ## 포트폴리오 자료
 
