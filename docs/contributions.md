@@ -19,7 +19,7 @@
 | 사후 퀴즈와 보고서 | 정오답과 해설을 먼저 확인할 수 있게 했습니다. 보고서가 준비되면 결과로 이동하고, 요청에 실패했을 때 입력했던 답을 남겼습니다. | [정오표 PR #191](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/191) · [보고서 PR #235](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/235) |
 | API 입력 검사 | 잘못된 작업 ID를 DB 접근 전에 검사하고, 사후 평가 점수와 첨부 메타데이터의 검증을 추가했습니다. | [ID 검사 PR #187](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/187) · [사후 점검 PR #294](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/294) |
 | 베타 검토 | 수정안 알림과 버전, 단일 스킬 재제안 범위, 퀴즈 보기 잘림과 검토 확정 조건을 보완했습니다. | [수정안 이슈 #287](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/issues/287) · [검토·재제안 이슈 #288](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/issues/288) · [베타 수정 PR #331](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/331) |
-| DB 설계와 학습·평가 | 팀원들과 PostgreSQL·pgvector 초기 설계에 참여하고 Qwen 학습과 출력 비교를 진행했습니다. | [팀 역할](https://github.com/SKN-Project/Project_final) · [실험·DB 기록](https://github.com/necknam/growpath-qwen-workbench) |
+| DB 설계와 학습·평가 | 팀원들과 PostgreSQL·pgvector 초기 설계에 참여하고 Qwen을 학습·평가했습니다. 동일 입력 10건의 모델 비교와 V18 단독 200건의 보완 평가에서 제약 충족과 구조 계약을 따로 봤습니다. | [팀 역할](https://github.com/SKN-Project/Project_final) · [평가 기록](growpath.md#qwen-27b-lora-파인튜닝과-출력-평가) |
 
 구내식당 정보가 나오지 않는 문제와 추천 자료 목록의 정렬·페이지네이션 요구는 이슈로 기록했습니다. [식단표 이슈 #327](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/issues/327) · [추천 목록 이슈 #326](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/issues/326)
 
