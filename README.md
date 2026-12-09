@@ -15,5 +15,5 @@
 ## 데이터 프로젝트와 실습
 
 - **Gym Churn Insight**에서 EDA 노트북을 만들고 Streamlit 이탈 분석 화면을 확장했습니다. [EDA PR #2](https://github.com/P-2nd/Project-2nd/pull/2) · [대시보드 PR #6](https://github.com/P-2nd/Project-2nd/pull/6)
-- **서울 버스 노선·정류장 시각화**에서 전체 구조와 ERD, Streamlit 화면 구조를 구상하고 실행 진입점과 의존성을 정리했습니다. [팀 역할](https://github.com/SKN-Project/Project_1) · [실행 진입점 PR #21](https://github.com/Team6-Project-1/Project_Team6/pull/21)
+- **서울 버스 노선·정류장 시각화** 프로젝트에서 서비스 전체 구조를 구상하고 ERD를 구성했습니다. Streamlit 화면을 설계하고 앱 실행 진입점과 의존성을 정리했습니다. [팀 역할](https://github.com/SKN-Project/Project_1) · [실행 진입점 PR #21](https://github.com/Team6-Project-1/Project_Team6/pull/21)
 - [프로젝트별 병합 PR과 이슈 인덱스](docs/contributions.md) · [SKN 캠프 프로젝트와 실습 안내](https://github.com/SKN-Project/Portfolio)
