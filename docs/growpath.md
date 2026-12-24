@@ -46,7 +46,7 @@ Crash 코스에서 모델이 지침 문구를 스킬 이름으로 복사한 사�
 
 ## Qwen 27B LoRA 파인튜닝과 출력 평가
 
-팀원들과 Qwen 27B LoRA 파인튜닝을 진행했습니다. 학습에 쓴 데이터와 별도 평가 입력을 나누고, 평가 입력과 생성 결과가 같은 사례인지 대조했습니다. 부분 수정 요청에서는 바꿔야 할 항목을 반영했는지와 유지해야 할 기존 항목이 남았는지를 따로 확인했습니다. 학습 설정과 가중치 병합 및 GGUF 변환 기록을 정리했습니다. [Qwen 학습·비교 환경](https://github.com/necknam/growpath-qwen-workbench/tree/main/qwen_factory)
+Qwen 27B LoRA 파인튜닝을 혼자 진행했습니다. 학습에 쓴 데이터와 별도 평가 입력을 나누고, 평가 입력과 생성 결과가 같은 사례인지 대조했습니다. 부분 수정 요청에서는 바꿔야 할 항목을 반영했는지와 유지해야 할 기존 항목이 남았는지를 따로 확인했습니다. 학습 설정과 가중치 병합 및 GGUF 변환 기록을 정리했습니다. [Qwen 학습·비교 환경](https://github.com/necknam/growpath-qwen-workbench/tree/main/qwen_factory)
 
 로드맵 생성 8건과 수정 2건에 같은 5점 척도를 적용했습니다. 동일 입력 10건의 종합 평균은 Base 27B 3.81점, V18 3.86점, gpt-6-luna 4.44점이었습니다. Base 대비 V18의 기간·시수·시작 단계 제약 충족 점수는 2.30에서 3.30으로 올랐고, JSON 구조 계약 점수는 4.60에서 3.35로 낮아졌습니다. 부분 수정 2건에서 유지해야 할 경로가 바뀐 사례를 확인했습니다. [5개 평가 항목과 채점 결과](https://github.com/necknam/growpath-qwen-workbench/blob/main/docs/최신_평가_결과_보고서.md#v18-5차원-재평가)
 
