@@ -46,9 +46,11 @@ Crash 코스에서 모델이 지침 문구를 스킬 이름으로 복사한 사�
 
 ## Qwen 27B LoRA 파인튜닝과 출력 평가
 
-Qwen 27B LoRA 파인튜닝을 혼자 진행했습니다. 학습에 쓴 데이터와 별도 평가 입력을 나누고, 평가 입력과 생성 결과가 같은 사례인지 대조했습니다. 부분 수정 요청에서는 바꿔야 할 항목을 반영했는지와 유지해야 할 기존 항목이 남았는지를 따로 확인했습니다. 학습 설정과 가중치 병합 및 GGUF 변환 기록을 정리했습니다. [Qwen 학습·비교 환경](https://github.com/necknam/growpath-qwen-workbench/tree/main/qwen_factory)
+Qwen 27B LoRA 파인튜닝을 혼자 진행했습니다. 학습에 쓴 데이터와 별도 평가 입력을 나눴습니다. 부분 수정 요청에서는 바꿔야 할 항목을 반영했는지와 유지해야 할 기존 항목이 남았는지를 따로 확인했습니다. 학습 설정과 가중치 병합 및 GGUF 변환 기록을 정리했습니다. [Qwen 학습·비교 환경](https://github.com/necknam/growpath-qwen-workbench/tree/main/qwen_factory)
 
-로드맵 생성 8건과 수정 2건에 같은 5점 척도를 적용했습니다. 동일 입력 10건의 종합 평균은 Base 27B 3.81점, V18 3.86점, gpt-6-luna 4.44점이었습니다. Base 대비 V18의 기간·시수·시작 단계 제약 충족 점수는 2.30에서 3.30으로 올랐고, JSON 구조 계약 점수는 4.60에서 3.35로 낮아졌습니다. 부분 수정 2건에서 유지해야 할 경로가 바뀐 사례를 확인했습니다. [5개 평가 항목과 채점 결과](https://github.com/necknam/growpath-qwen-workbench/blob/main/docs/최신_평가_결과_보고서.md#v18-5차원-재평가)
+로드맵 생성 8건과 수정 2건을 같은 5점 척도로 평가했습니다. 논문을 참고한 기준에 따라 LLM이 채점했고, 사람 채점과는 비교하지 못했습니다. 같은 입력 10건의 종합 평균은 V18 3.86점, gpt-6-luna 4.44점이었습니다. V18의 기간·시수·시작 단계 제약 충족 점수는 3.30점, JSON 구조 계약 점수는 3.35점이었습니다. 부분 수정 2건에서 유지해야 할 경로가 바뀐 사례를 확인했습니다. [5개 평가 항목과 채점 결과](https://github.com/necknam/growpath-qwen-workbench/blob/main/docs/최신_평가_결과_보고서.md#v18-5차원-재평가)
+
+처음에는 학습 전 모델(Base 27B)과도 비교했지만, Base 답변이 개정 전 입력으로 만들어진 것을 뒤늦게 확인해 그 비교를 뺐습니다. 두 모델이 같은 입력에 답한 10쌍을 다시 채점했을 때 차이는 작았고, 학습 효과로 해석하지 않았습니다. [비교 오류와 재채점 결과](https://github.com/necknam/growpath-qwen-workbench/blob/main/docs/최신_평가_결과_보고서.md#base-27b-비교-정정-2026-12-26)
 
 V18만 대상으로 한 보완 평가 200건은 평균 4.32점이었고, 199건이 유효한 JSON이었습니다. 시작 단계 이전 중복 배정과 부분 수정 시 보존 경로 위반이 남았습니다. [200건의 평가 범위와 잔여 결함](https://github.com/necknam/growpath-qwen-workbench/blob/main/docs/최신_평가_결과_보고서.md#v18-단독-보완-평가-200건)
 
