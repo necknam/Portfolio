@@ -32,7 +32,7 @@ Crash 코스에서 모델이 지침 문구를 스킬 이름으로 복사한 사�
 
 ## PostgreSQL과 pgvector 활용
 
-팀의 DB·벡터 검색 초기 설계에 참여해 학습 자료, 사내 규정, 생활안내의 검색 범위를 나누고 키워드와 벡터를 함께 쓰는 검색 구조를 정리했습니다. [DB·학습 실험 저장소](https://github.com/necknam/growpath-qwen-workbench)
+팀의 DB·벡터 검색 초기 설계를 맡아 학습 자료, 사내 규정, 생활안내의 검색 범위를 나누고 키워드와 벡터를 함께 쓰는 검색 구조를 정리했습니다. [DB·학습 실험 저장소](https://github.com/necknam/growpath-qwen-workbench)
 
 직원이 보완 요청 버튼을 다시 눌렀을 때 생성된 수정안이 있으면 바로 열고, 작성 중이면 진행 화면으로 이동하도록 React 화면을 수정했습니다. 서버에서는 같은 로드맵의 요청이 동시에 들어올 수 있어 PostgreSQL에서 프로젝트 행을 잠그고, 진행 중인 작업 조회와 새 작업 등록을 같은 트랜잭션에 묶었습니다. 충돌 시 서버는 HTTP `409`를 반환합니다. [수정안 PR #284](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team/pull/284)
 
