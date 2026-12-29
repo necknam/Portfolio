@@ -9,6 +9,7 @@
 | 작업 | 맡은 일 | 확인할 자료 |
 | --- | --- | --- |
 | **무선 센서 네트워크 석사 연구** | Decision Transformer로 전송 노드를 고르는 정책을 설계하고, MATLAB에서 DQN·LEACH-RLC와 12개 조건을 비교했습니다. ICAIIC 2026에 제1저자로 발표해 우수논문상을 받았습니다. | [연구 기록](docs/wsn-research.md) · [비교 데이터와 차트](https://github.com/necknam/wsn-rl-benchmark) · [학회 논문](https://doi.org/10.1109/ICAIIC68212.2026.11454374) |
+| **뇌과학 논문 근거 에이전트** | 개인 프로젝트입니다. 논문 200편에서 근거 문장을 찾아 답하는 에이전트를 만들고, 모델만 쓴 답, 단일 에이전트, 멀티에이전트를 질문 30개로 비교했습니다. 논문 검색은 효과가 있었지만 멀티에이전트의 이점은 확인하지 못했고 비용은 2.1배였습니다. 채점은 AI로만 했고 사람 채점과 비교하지는 못했습니다. | [결과와 한계](https://github.com/necknam/neuro-evidence-agent) |
 | **GrowPath** | 진단 문항 사전 생성, LangGraph 기반 진단·로드맵 에이전트, Ollama 응답 정규화, 코스별 자료 선택과 수정안 처리 등을 개발했습니다. PostgreSQL·pgvector 초기 설계와 Qwen LoRA 학습·평가는 혼자 맡았습니다. | [프로젝트 기여](docs/growpath.md) · [Qwen V18 재평가](docs/growpath.md#qwen-27b-lora-파인튜닝과-출력-평가) · [팀 저장소](https://github.com/20260528-skn-family-ai-33/SKN33-Final-2Team) |
 | **Paper Scholar** | arXiv 검색·저장과 PDF 다운로드를 구현하고 검색과 저장에 구조화 로그를 추가했습니다. 웹 서비스로 확장한 뒤에는 AWS·Docker 배포 자동화, Docker 빌드 캐시, RunPod의 Ollama 연결을 맡았습니다. | [검색에서 배포까지](docs/paper-scholar.md) · [3차 팀 저장소](https://github.com/SKN33-3rdProject-Team2/AcademicPaper_RAG_Chatbot) · [4차 팀 저장소](https://github.com/SKN33-4thProject-Team2/Paper_Scholar) |
 
